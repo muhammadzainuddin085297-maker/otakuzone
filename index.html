@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OtakuZone - Web Anime</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #3b82f6, #9333ea);
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        h2 {
+            margin-bottom: 1.5rem;
+            border-left: 5px solid #3b82f6;
+            padding-left: 10px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background-color: #1e293b;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card-content {
+            padding: 1.5rem;
+        }
+        .card-content h3 {
+            color: #60a5fa;
+            margin-bottom: 0.5rem;
+        }
+        .card-content p {
+            font-size: 0.95rem;
+            color: #94a3b8;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            background-color: #020617;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>⚡ OtakuZone</h1>
+        <p>Portal Rekomendasi Anime Terbaik & Terkeren</p>
+    </header>
+
+    <div class="container">
+        <h2>Anime Populer Minggu Ini</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-content">
+                    <h3>Solo Leveling</h3>
+                    <p>Perjalanan Sung Jin-woo dari hunter terlemah hingga menjadi Monarch bayangan yang terkuat.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Jujutsu Kaisen</h3>
+                    <p>Pertarungan epik para penyihir jujutsu melawan kutukan terkutuk demi melindungi dunia manusia.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Kimetsu no Yaiba</h3>
+                    <p>Aksi Tanjiro Kamado membasmi para iblis demi menyembuhkan adiknya yang berubah jadi iblis.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 OtakuZone. Dibuat langsung dari HP via Termux.</p>
+    </footer>
+
+</body>
+</html>
